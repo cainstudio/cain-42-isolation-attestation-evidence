@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.evidence.repo.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bundles": [
+  "e110-governed-organism-2026-11-19",
+  "e110-full-organism-2026-11-19",
+  "e102-persistent-organism-2026-11-19",
+  "e86-agi-infrastructure-2026-11-17"
+ ]
+}
